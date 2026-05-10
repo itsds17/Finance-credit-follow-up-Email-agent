@@ -1,0 +1,7 @@
+invoice_no,client_name,amount,due_date,email,followup_count
+INV-1001,Acme Retail Pvt Ltd,1250.00,2026-05-08,ankit32anki@gmail.com,0
+INV-1002,BlueWave Logistics,3420.50,2026-05-01,finance@bluewave.com,1
+INV-1003,Sunrise Manufacturing,8999.99,2026-04-20,accounts@sunrise-mfg.com,2
+INV-1004,NovaTech Solutions,2140.75,2026-04-10,ar@novatech.io,2
+INV-1005,GreenField Traders,560.00,2026-03-30,ishuvadwani14@gmail.com,3
+INV-1006,Zenith Consulting,4300.00,2026-06-01,finance@zenithconsulting.com,0
